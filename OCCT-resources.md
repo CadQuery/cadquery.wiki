@@ -11,6 +11,7 @@
 * http://quaoar.su/blog/category/occt/next/11
 * http://opencascade.wikidot.com/start
 * https://www.cnblogs.com/opencascade/
+* http://www.creativecadtechnology.com/OCC/
 
 ## Related software
 
