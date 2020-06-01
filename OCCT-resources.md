@@ -15,6 +15,14 @@
 
 ## Related software
 
+### Bindings
 * PythonOCC
 * PyOCCT
+
+### Applications
 * FreeCAD
+* SALOME
+* Analysis Situs
+* TiGL
+* NaroCAD 
+* insightcae
