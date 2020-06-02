@@ -22,7 +22,9 @@
 ### Applications
 * FreeCAD
 * SALOME
-* Analysis Situs
+* [Analysis Situs](http://analysissitus.org/)
 * TiGL
 * NaroCAD 
 * insightcae
+* [ESP](https://acdl.mit.edu/ESP)
+* [declaracad](https://github.com/codelv/declaracad)
