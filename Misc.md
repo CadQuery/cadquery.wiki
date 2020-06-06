@@ -6,3 +6,7 @@ Some theory:
 NURBS modeler with BSD license
 
 * http://ayam.sourceforge.net/
+
+Other interesting projects
+
+* https://www.geometrictools.com/index.html
