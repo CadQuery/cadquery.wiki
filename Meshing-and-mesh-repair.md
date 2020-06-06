@@ -4,6 +4,7 @@ Some resources on mesh repair:
 * Polymender (no sourcecode)
 * https://sourceforge.net/projects/meshprocessing/
 * https://github.com/pmp-library/pmp-library
+* https://github.com/hjwdzh/Manifold
 
 We might want to look into other software for mesh generation
 
