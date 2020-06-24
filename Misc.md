@@ -7,6 +7,10 @@ NURBS modeler with BSD license
 
 * http://ayam.sourceforge.net/
 
+More NURBS
+
+* http://libnurbs.sourceforge.net/
+
 Other interesting projects
 
 * https://www.geometrictools.com/index.html
