@@ -10,3 +10,6 @@ Current idea is to formulate everything as numerical optimization problem. It wo
 
 * https://github.com/yixuan/LBFGSpp
 * https://eigen.tuxfamily.org/dox/unsupported/classEigen_1_1LevenbergMarquardt.html
+
+Relevant parametrization of quaternions:
+https://www.plymouth.ac.uk/uploads/production/document/path/8/8594/Terzakis_et_al_2012__A_Recipe_on_the_Parameterization_of_Rotation_Matrices...MIDAS.SME.2012.TR.004.pdf
