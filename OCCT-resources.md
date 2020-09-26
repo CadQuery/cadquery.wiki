@@ -1,5 +1,6 @@
 ## Official docs
 
+* https://old.opencascade.com/doc/occt-7.4.0/refman/html/index.html
 * https://www.opencascade.com/doc/occt-7.4.0/refman/html/
 * https://www.opencascade.com/doc/occt-7.4.0/overview/html/index.html
 * https://dev.opencascade.org/index.php?q=home/main_page
