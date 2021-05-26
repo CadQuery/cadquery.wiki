@@ -13,6 +13,7 @@
 * http://opencascade.wikidot.com/start
 * https://www.cnblogs.com/opencascade/
 * http://www.creativecadtechnology.com/OCC/
+* https://www.youtube.com/playlist?list=PL_WFkJrQIY2iVVchOPhl77xl432jeNYfQ
 
 ## Related software
 
