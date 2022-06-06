@@ -25,3 +25,9 @@ This page lists some topics/thoughts to facilitate discussion. The items are num
 
  14. One discussion revolved around extended export functionality. One argument is that cq should not reach far above OCP. another argument would allow that, because it would be beneficial to  lots of people
  15. One feature that was clearly within scope of core, 'thicken', was authored but ultimately not included in core because of disagreements about the implementation.  this begs the question: what should the ground rules be? Are different coding styles allowed, etc.
+
+## Ideas
+ 16. What do people think about making plugins more django like?
+ 17. If so, how would we go about finding/listing said items, so people know where they are?  In the end, there has to be a list somewhere. 
+ 18. How would we manage matching which versions of plugins use which CQ versions
+ 19. How would we allow plugin authors to export multiple versions of a plugin for alpha/beta/stable. 
