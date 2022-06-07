@@ -1,4 +1,4 @@
-# What are the best ways to extending cadquery? 
+# What are the best ways to extend cadquery? 
 
 This page lists some topics/thoughts to facilitate discussion. The items are numbered for easy reference in conversation
 
