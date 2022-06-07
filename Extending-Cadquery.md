@@ -16,7 +16,7 @@ This page lists some topics/thoughts to facilitate discussion. The items are num
  7. We do have a standard proposal on how to use plugins, which use monkey patching
  8. **There does appear to be more standard ways to support plugins**, such as here: https://packaging.python.org/en/latest/guides/creating-and-discovering-plugins/
  9. **vertical plugins like django?** CQ does not have a rich set of plugin interfaces. How do people feel about extensive plugins like django uses, where a plugin can contribute functionality at lots of layers? 
- 10. **so really great work uses plugins, some doesnt ** cq-kit and cq-warehouse how should we help these projects?  
+ 10. **some really great work uses plugins, some doesnt** cq-kit and cq-warehouse how should we help these projects?  
  11. if we want to make it easy for users, and we want to support extensions that are separate projects, should we have a curated list of third party repos?
  12. what would we say is the very core of CQ, and what things would we say are NOT core?
  13. **CQ is like Java Spring** In my day job, i work a lot in the Java ecosystem. If you know Java, you know Spring, which was once a small, tidy library. Then people kept adding great code. It was useful! But then spring got really really big.  And it became hard to choose versions, because there were so many included modules.  Eventually, spring went hyper-modular, and kept only the very core in core, splitting out all of the modules. this made it easier to tune which bits you want.  but introduced another problem of trying to find which modules are compatible with what
