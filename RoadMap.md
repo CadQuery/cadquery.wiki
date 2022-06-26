@@ -3,18 +3,18 @@
 This roadmap describes where CQ is heading.  Currently, posted for community discussion.
 
 ## Rules of Engagement/Philosophy
-* User experience is first
-  * Most users are not python experts
-  * Consistency is important
-* Contributing should be easy
-  * Volunteers don't have time to understand thousands of lines
-  * Lots of tests  
-* Discussion Ettiquete
-  * Try to do what's best for CQ, and assume others do too  
-  * Be open minded
-  * Be nice
-* Favor progress over correctness when both are not possible
-* As a volunteer project, but we want to keep moving forward. We should always  abide non-action, but we NOT abide blocking progress through in-action
+1. User experience is first
+   A Most users are not python experts
+   A Consistency is important
+2. Contributing should be easy
+   * Volunteers don't have time to understand thousands of lines
+   * Lots of tests  
+3. Discussion Etiquette
+   * Try to do what's best for CQ, and assume others do too  
+   * Be open minded
+   * Be nice
+1. Favor progress over correctness when both are not possible
+1. As a volunteer project, but we want to keep moving forward. We should always  abide non-action, but we NOT abide blocking progress through in-action
 
 ## Objectives
 1. Avoid python 2/3 type situation
