@@ -87,7 +87,23 @@ Proposed steps to accomplish proposed objectives.
 All of the proposed steps would be done on master branch with no breaking changes, on CQ 2.x stream
 The last step of the roadmap removes deprecated functionality, culminating in CQ 3.0
 
-![cq-roadmap](https://user-images.githubusercontent.com/1297923/175793887-282aeb19-56de-47cf-8ff9-8995f50a05e1.png)
+## Roadmap Steps
+1. Talking:  Consensus on Ground Rules and Objectives
+2. Talking then coding: Reference Models and Tests
+3. Talking: Design
+   * Modeling Context
+   * Extensions
+   * Operations
+4. Coding: add part api+deps
+5. Coding: add extensions
+6. refactor kernel adapter
+  *  add snake case aliases for camelCased things we want to keep
+  *  mark things to delete deprecated
+7. refactor fluent api
+  *  add snake case aliases for camelCased things we want to keep
+  *  mark things to delete deprecated
+8. kernel driver seam
+9. CQ 3.0: remove deprecated
 
 ## Roadmap steps in detail
 
@@ -277,6 +293,7 @@ The main constraints/ starting points for this new api are:
    * replace combine=true with a combine function
    * add an Axis
    * nicer code using context managers
+1. We can create snake_case aliases for all old camelCase methods, marking old ones deprecated
 
 I'm sure i forgot several features that would be cool. I think sky's the limit here, because we wont break anything. 
 
