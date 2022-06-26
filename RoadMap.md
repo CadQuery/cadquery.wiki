@@ -193,26 +193,26 @@ For the most part, the existing works well, but there are a few problems:
 tracking 
 
 The proposed operations.py would be a package that contributes a list of 2d or 3d modifications. Each operation would be a single class, maybe something like this:
-
-`class BaseOperation(object):`
-    `def __init__(self,id, modelling_context):`
-        `self.id = id`
-        `self.context = modelling_context`
-        `self.shape_log = ShapeLog()`
-        `self.success = False`
-        `self.result_message = None`
+```
+class BaseOperation(object):
+    def __init__(self,id, modelling_context):
+        self.id = id
+        self.context = modelling_context
+        self.shape_log = ShapeLog()
+        self.success = False
+        self.result_message = None
     
-    `def get_generated(self):`
-        `return stuff generated`
-    `def get_modified(self): `
-        `return modified shapes    `
-    `def set_result(self,success,message="OK"):`
-        `self.success = success`
-        `self.result_message = message`
+    def get_generated(self):
+        return stuff generated
+    def get_modified(self): 
+        return modified shapes    
+    def set_result(self,success,message="OK"):
+        self.success = success
+        self.result_message = message
         
-    `def perform(self):`
-        `r.set_result(False,"Not Implemented. Please subclass this. typically, this means create some geometry, add to shape_history, and set result")`
-
+    def perform(self):
+        r.set_result(False,"Not Implemented. Please subclass this. typically, this means create some geometry, add to shape_history, and set result")
+```
 
 Benefits are:
 
