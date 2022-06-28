@@ -23,6 +23,9 @@ This roadmap describes where CQ is heading.  Currently, posted for community dis
 1. As a volunteer project, but we want to keep moving forward. 
 
 ## Objectives
+
+In CQ 3.0, we seek to accomplish these items. Items are listed in priority order.
+
 1. Avoid python 2/3 type situation
    * Current fluent api must stay working
    * add new things 
