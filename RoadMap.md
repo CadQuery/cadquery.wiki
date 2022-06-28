@@ -4,17 +4,23 @@ This roadmap describes where CQ is heading.  Currently, posted for community dis
 
 ## Rules of Engagement/Philosophy
 1. User experience is first
-   A Most users are not python experts
-   A Consistency is important
+   * Most users are not python experts. Keep things simple when possible
+   * Consistency in the codebase is important. We don't want some methods having parameters in snake_case and others in camelCase. Nor do we want parameters with the same name take a letter in some methods, words in another, and enums in a third. They should all be consistent.
 2. Contributing should be easy
-   * Volunteers don't have time to understand thousands of lines
-   * Lots of tests  
+   * Volunteers don't have time to understand thousands of lines of code.  Make things small and self contained as much as possible.
+   * Tests help to document what the code does. Write tests to showcase how methods work and whats supposed to not work. Each pull request should have tests to show what has changed or been added (exception is documentation changed).
+   * Volunteers contributed their personal time to write contributions, so we should work hard to accept the work.  This means tolerating small syntax issues and fixing them in a later PR, or helping a contributor get the code to the right state.  Blocking a contribution may effectively stop contributions from that person forever!
+
 3. Discussion Etiquette
    * Try to do what's best for CQ, and assume others do too  
    * Be open minded
    * Be nice
-1. Favor progress over correctness when both are not possible
-1. As a volunteer project, but we want to keep moving forward. We should always  abide non-action, but we NOT abide blocking progress through in-action
+1. Keep moving forward
+   * We strive for consensus when disagreement occurs. However, core developers will have the final say if consensus can not be reached. 
+   * We'd rather move forward with an imperfect compromise than to get into analysis paralysis for too long
+   * If a participant disappears or refuses to continue the discussion the discussion becomes stale, someone else take action based on the discussion.
+   
+1. As a volunteer project, but we want to keep moving forward. 
 
 ## Objectives
 1. Avoid python 2/3 type situation
