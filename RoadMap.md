@@ -22,6 +22,7 @@ This roadmap describes where CQ is heading.  Currently, posted for community dis
    * add new things 
 2. Make it easier for novices to use CQ
    * Improved documentation
+   * __repr__ on lots of things so that print() shows what's going on
    * More examples
    * Direct (non-fluent) api
    * Address usability concerns
