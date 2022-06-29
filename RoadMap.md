@@ -56,7 +56,7 @@ Coding opinions here should be applied to new code in the cadquery project only.
 2. Try to avoid having things that do the same thing named differently
 3. We should allow code duplication in the interest of reverse compatibility when the risk mitigation is non-trival
 4. Lets try to move to immutable objects and eliminate copies of methods that have a side-affect and non-side affect version: example: moved and move
-5. avoid files > 1000 lines. These tend to work against modularity, which in turn tends to make it hard for new contributors
+5. avoid files > 1000 lines. These tend to work against modularity, which in turn tends to make it hard for new contributors, and discourages modular testing
 6. Lets stay with these things, which seem to be serving well:
    * sphinx (and cq_directive)
    * pytest for tests
