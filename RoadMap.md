@@ -50,17 +50,17 @@ In CQ 3.0, we seek to accomplish these items. Items are listed in priority order
 Coding opinions here should be applied to new code in the cadquery project only.  IE, none of them are to be considered strong enough to break existing stuff, or to another project/repo.
 
 1. PEP8/PEP484
-  * New apis should be PEP8 (snake case)  and PEP484  ( type hints) compliant.  The fact that the core isn't is Dave's fault-- old java habits! I'm sorry.
-  * Old apis shouldn't be changed just to make them compliant
-  * keep pylance and black happy
+   * New apis should be PEP8 (snake case)  and PEP484  ( type hints) compliant.  The fact that the core isn't is Dave's fault-- old java habits! I'm sorry.
+   * Old apis shouldn't be changed just to make them compliant
+   * keep pylance and black happy
 2. Try to avoid having things that do the same thing named differently
 3. We should allow code duplication in the interest of reverse compatibility when the risk mitigation is non-trival
 4. Lets try to move to immutable objects and eliminate copies of methods that have a side-affect and non-side affect version: example: moved and move
 5. avoid files > 1000 lines. These tend to work against modularity, which in turn tends to make it hard for new contributors
 6. Lets stay with these things, which seem to be serving well:
-  * sphinx (and cq_directive)
-  * pytest for tests
-  * both conda and pip are good and worth having
+   * sphinx (and cq_directive)
+   * pytest for tests
+   * both conda and pip are good and worth having
 7. when doing versioning, lets follow semver.org
 8. prefer kwargs for functions/methods
 
