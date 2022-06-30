@@ -10,6 +10,7 @@ This roadmap describes where CQ is heading.  Currently, posted for community dis
    * Volunteers don't have time to understand thousands of lines of code.  Make things small and self contained as much as possible.
    * Tests help to document what the code does. Write tests to showcase how methods work and whats supposed to not work. Each pull request should have tests to show what has changed or been added (exception is documentation changed).
    * Volunteers contributed their personal time to write contributions, so we should work hard to accept the work.  This means tolerating small syntax issues and fixing them in a later PR, or helping a contributor get the code to the right state.  Blocking a contribution may effectively stop contributions from that person forever!
+   * Suggested rule for accepting MR/PR: "are things better with or without this MR?" Thanks Antti !
 
 3. Discussion Etiquette
    * Try to do what's best for CQ, and assume others do too  
