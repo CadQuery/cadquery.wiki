@@ -63,6 +63,7 @@ Coding opinions here should be applied to new code in the cadquery project only.
    * both conda and pip are good and worth having
 7. when doing versioning, lets follow semver.org
 8. prefer kwargs for functions/methods
+9. Let's try to solve the confusion with Vector, Location, Tuple, etc.  Users commonly complain that there doesnt seem to be a standard, so its confusing. 
 
 ## Definitions
 Throughout this document, bolded terms are references to this list of definitions.
