@@ -20,8 +20,6 @@ This roadmap describes where CQ is heading.  Currently, posted for community dis
    * We strive for consensus when disagreement occurs. However, core developers will have the final say if consensus can not be reached. 
    * We'd rather move forward with an imperfect compromise than to get into analysis paralysis for too long
    * If a participant disappears or refuses to continue the discussion the discussion becomes stale, someone else take action based on the discussion.
-   
-1. As a volunteer project, but we want to keep moving forward. 
 
 ## Objectives
 
