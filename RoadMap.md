@@ -33,7 +33,10 @@ In CQ 3.0, we seek to accomplish these items. Items are listed in priority order
    * __repr__ on lots of things so that print() shows what's going on
    * More examples
    * Direct (non-fluent) api
-   * Address usability concerns
+   * Address usability concerns. Examples:
+        * Exception handling: should OCC layer exceptions be re-raised, if so , what additional info could be provided?
+        * tuple/vector/location
+        * magic things 
 3. Make it easier to contribute to CQ
    * more modularized code: understand less stuff before you can contribute
    * first-class extensions
