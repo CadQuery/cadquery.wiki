@@ -112,21 +112,24 @@ The last step of the roadmap removes deprecated functionality, culminating in CQ
 
 ## Roadmap Steps
 1. Talking:  Consensus on Ground Rules and Objectives
-2. Talking then coding: Reference Models and Tests
-3. Talking: Design
+1. Talking then coding: Reference Models and Tests
+1. Talking: Design
    * Modeling Context
    * Extensions
    * Operations
-4. Coding: add part api+deps
-5. Coding: add extensions
-6. refactor kernel adapter
+1. Coding: modeling context
+1. Coding: add part api+deps
+1. Coding: operations: 
+     * add new plus tests
+     * delegate shape* to opearations
+1. Coding: add extensions
+1. refactor kernel adapter
   *  add snake case aliases for camelCased things we want to keep
   *  mark things to delete deprecated
-7. refactor fluent api
+1. refactor fluent api
   *  add snake case aliases for camelCased things we want to keep
   *  mark things to delete deprecated
-8. kernel driver seam
-9. CQ 3.0: remove deprecated
+1. CQ X.0: remove deprecated
 
 ## Roadmap steps in detail
 
