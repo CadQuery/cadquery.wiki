@@ -38,6 +38,10 @@ This roadmap will not producing any breaking changes until the very end (see #1 
         * reference models showing worked examples of doing the same object > 1 way
    * __repr__ on lots of things so that print() shows what's going on
    * Direct (non-fluent) api
+        * avoid hidden contexts
+        * explicit steps and type hints to guide the user
+        * handle both wire based and face-boolean operations
+        * compatible with constraints
    * Address usability concerns. Examples:
         * Exception handling: should OCC layer exceptions be re-raised, if so , what additional info could be provided?
         * tuple/vector/location
