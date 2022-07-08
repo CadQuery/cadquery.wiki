@@ -49,7 +49,7 @@ This roadmap will not producing any breaking changes until the very end (see #1 
 3. Make it easier to contribute to CQ
    * more modularized code: understand less stuff before you can contribute
    * first-class extensions
-       * create seams to allow extensions to contribute code at well defined points: selector, operation, reference models
+       * create seams to allow extensions to contribute code at well defined points: selector, operation/direct api, reference models
        * generate omnibus documentation for cq plus all supported extensions together
        * provide an evolution for extensions to migrate from third party to fully managed by cq, without breaking them as the transition. This is generally how they are done in [django](https://www.djangoproject.com/)
        * [probably using [stevedore](https://docs.openstack.org/stevedore/latest/)?]) 
