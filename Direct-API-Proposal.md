@@ -164,9 +164,15 @@ class CornerRectangle(PlanarOperation,WireOperation):
         self.height=height
 
 class PolyLine(PlanarOperation,WireOperation):
-    def __init__(self,workplane:Workplane, points= List[TUPLE_2D]):
+    def __init__(self,workplane:Workplane, points:List[TUPLE_2D]):
         super.__init__(workplane=workplane)
 
+class Line(PlanarOperation,EdgeOperation):
+    def __init__(self,workplane:Workplane, from:TUPLE_2D = (0,0), to:TUPLE_2D = (0,0) ):
+        super.__init__(workplane=workplane)
+
+    def edge(self) -> Edge:
+        pass
 
 class LocatedOperation(ABC):
     #mixin
@@ -290,4 +296,12 @@ class PointPattern():
         return r
             
 
+```
+
+## Examples
+Example of creating an edge between two points
+
+```
+     p = Plane.XY
+     e = Line(plane=p, from=(0,0), to=(1,1)).edge()
 ```
