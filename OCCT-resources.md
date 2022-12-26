@@ -15,6 +15,8 @@
 * http://www.creativecadtechnology.com/OCC/
 * https://www.youtube.com/playlist?list=PL_WFkJrQIY2iVVchOPhl77xl432jeNYfQ
 * https://unlimited3d.wordpress.com/
+* https://github.com/gkv311/occt-examples
+* https://github.com/gkv311/occt-draw
 
 ## Related software
 
@@ -32,3 +34,4 @@
 * [ESP](https://acdl.mit.edu/ESP)
 * [declaracad](https://github.com/codelv/declaracad)
 * [mayo](https://github.com/fougue/mayo)
+* [kodacad](https://github.com/dblanding/kodacad)
