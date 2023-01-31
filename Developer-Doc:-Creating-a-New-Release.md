@@ -62,6 +62,11 @@ python -m twine upload dist/*
 ```
 Test this final release in a virtual environment, and if there are no errors, you are done.
 
+## Tag the release
+temporary placeholder for this step - please check and complete for 2.2
+
+Tagging the release will automatically build the conda packages.
+
 ## Change __init__.py version back to dev
 
 Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to start next release cycle.
