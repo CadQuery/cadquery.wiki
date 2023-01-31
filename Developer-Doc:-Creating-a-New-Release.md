@@ -68,4 +68,4 @@ Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to st
 
 ## Change setup.py back to use SCM version
 
-Uncomment `use_scm_version=True` and remove `version="x.y.z",` that is just below it.
+Uncomment `use_scm_version=True` and comment out the `version="x.y.z",` entry that is just below it.
