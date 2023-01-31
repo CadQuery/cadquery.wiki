@@ -18,9 +18,49 @@ Create a PR for the release changes to give other devs and the broader community
 
 Just what the section title says.
 
-## Publish to PyPI
+## Publish to PyPI [reference](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
 
-TODO: Add commands here
+Change to the root of your local copy of the CadQuery repo.
+
+1. Make sure pip is the latest version.
+```
+pip install --upgrade pip
+```
+2. Install the latest *build* package from PyPA.
+```
+pip install --upgrade build
+```
+3. Perform the build.
+```
+python -m build
+```
+4. Make sure that a dist directory was created with a `.tar.gz` file in it and a `.whl` file.
+```
+ls dist
+```
+Example listing for CadQuery version 2.2.0:
+
+![dist_dir_listing](https://user-images.githubusercontent.com/1015439/215747091-6c26cb02-eda4-4bf0-8223-37bfb6ebbabe.png)
+5. Install the latest version of the twine package.
+```
+pip install --upgrade twine
+```
+6. Upload the dist to testpypi first to make sure the upload works correctly.
+```
+python -m twine upload --repository testpypi dist/*
+```
+You will be asked for a username and password. For the username use `__token__` and for the password use the token you have generated at [testpy](https://test.pypi.org/) under your user account settings.
+7. Create a virtual environment and do a test install of the newly created release.
+```
+pip install --index-url https://test.pypi.org/simple/ --no-deps cadquery
+```
+You have to use `--no-deps` because the dependency packages are not available on TestPyPI.
+If everything worked without errors, you can now upload to the real PyPI.
+8. Upload to the real PyPI
+```
+python -m twine upload dist/*
+```
+Test this final release in a virtual environment, and if there are no errors, you are done.
 
 ## Change __init__.py version back to dev
 
