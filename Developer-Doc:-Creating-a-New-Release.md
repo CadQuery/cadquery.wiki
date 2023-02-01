@@ -63,7 +63,7 @@ python -m twine upload dist/*
 Test this final release in a virtual environment, and if there are no errors, you are done.
 
 ## Tag the release
-temporary placeholder for this step - please check and complete for 2.2
+A Release should be created through the GitHub interface, and that release should be set to create a tag with the version number when it is published. So for CadQuery 2.2.0, the tag would be `2.2.0`. The title of the release can be something simple, like `CadQuery 2.x.y`.
 
 Tagging the release will automatically build the conda packages.
 
