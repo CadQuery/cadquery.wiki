@@ -1,10 +1,14 @@
 ## setup.py Changes
 
-Comment out `use_scm_version=True` and add `version="x.y.z",` just below it.
+Update the version string: `version="x.y.z".
 
 ## __init__.py Changes
 
 Change the version number in the `__init__.py` file in the root `cadquery` directory: `__version__ = "x.y-dev"` becomes `__version__ = "x.y.z"`
+
+## doc/conf.py Changes
+
+Update the sphinx doc short and full version strings.  `version="x.y"`  `release="x.y.z"`.
 
 ## Update changes.md
 
@@ -67,10 +71,6 @@ A Release should be created through the GitHub interface, and that release shoul
 
 Tagging the release will automatically build the conda packages.
 
-## Change __init__.py version back to dev
+## Change __init__.py, setup.py version back to dev
 
 Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to start next release cycle.
-
-## Change setup.py back to use SCM version
-
-Uncomment `use_scm_version=True` and comment out the `version="x.y.z",` entry that is just below it.
