@@ -71,6 +71,6 @@ A Release should be created through the GitHub interface, and that release shoul
 
 Tagging the release will automatically build the conda packages.
 
-## Change __init__.py, setup.py version back to dev
+## Change __init__.py, setup.py and doc/conf.py version back to dev
 
 Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to start next release cycle.
