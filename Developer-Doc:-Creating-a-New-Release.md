@@ -55,12 +55,14 @@ pip install --upgrade twine
 python -m twine upload --repository testpypi dist/*
 ```
 You will be asked for a username and password. For the username use `__token__` and for the password use the token you have generated at [testpy](https://test.pypi.org/) under your user account settings.
+
 7. Create a virtual environment and do a test install of the newly created release.
 ```
 pip install --index-url https://test.pypi.org/simple/ --no-deps cadquery
 ```
 You have to use `--no-deps` because the dependency packages are not available on TestPyPI.
 If everything worked without errors, you can now upload to the real PyPI.
+
 8. Upload to the real PyPI
 ```
 python -m twine upload dist/*
