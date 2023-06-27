@@ -74,3 +74,8 @@ Tagging the release will automatically build the conda packages.
 ## Change __init__.py, setup.py and doc/conf.py version back to dev
 
 Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to start next release cycle.
+
+## Update README.md and doc/installation.rst (if needed)
+
+Review the installation instructions and update as necessary.  Update/remove out of date references to "latest" release version.  Check for out of date OCCT version pins.
+  
