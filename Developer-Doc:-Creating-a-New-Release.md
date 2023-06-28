@@ -46,27 +46,37 @@ Example listing for CadQuery version 2.2.0:
 
 ![dist_dir_listing](https://user-images.githubusercontent.com/1015439/215747091-6c26cb02-eda4-4bf0-8223-37bfb6ebbabe.png)
 
-5. Install the latest version of the twine package.
+5. Ensure that the dependencies are included by opening the wheel file with an archive manager and making sure that all of CadQuery's dependencies are included in `cadquery-2.x.y.dist-info/METADATA` as `Requires-Dist` directives. If they are not, try creating a fresh venv environment and retry the build. Do not use conda for building PyPI release packages.
+
+6. Install the latest version of the twine package.
+
 ```
 pip install --upgrade twine
 ```
-6. Upload the dist to testpypi first to make sure the upload works correctly.
+
+7. Upload the dist to testpypi first to make sure the upload works correctly.
+
 ```
 python -m twine upload --repository testpypi dist/*
 ```
+
 You will be asked for a username and password. For the username use `__token__` and for the password use the token you have generated at [testpy](https://test.pypi.org/) under your user account settings.
 
-7. Create a virtual environment and do a test install of the newly created release.
+8. Create a virtual environment and do a test install of the newly created release.
+
 ```
 pip install --index-url https://test.pypi.org/simple/ --no-deps cadquery
 ```
+
 You have to use `--no-deps` because the dependency packages are not available on TestPyPI.
 If everything worked without errors, you can now upload to the real PyPI.
 
-8. Upload to the real PyPI
+9. Upload to the real PyPI
+
 ```
 python -m twine upload dist/*
 ```
+
 Test this final release in a virtual environment, and if there are no errors, you are done.
 
 ## Tag the release
