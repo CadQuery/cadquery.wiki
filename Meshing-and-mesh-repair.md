@@ -12,3 +12,8 @@ We might want to look into other software for mesh generation
 
 * Netgen
 * SMESH
+* https://www.larosterna.com/oss/
+* https://www.ljll.fr/perronnet/
+* lagrit
+* gmsh
+* https://www.nektar.info/nekmesh-an-open-source-high-order-mesh-generation-framework/
