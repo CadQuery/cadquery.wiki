@@ -17,3 +17,4 @@ We might want to look into other software for mesh generation
 * lagrit
 * gmsh
 * https://www.nektar.info/nekmesh-an-open-source-high-order-mesh-generation-framework/
+* https://cassiopee.onera.fr/
