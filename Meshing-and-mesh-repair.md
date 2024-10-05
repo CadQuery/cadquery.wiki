@@ -19,3 +19,4 @@ We might want to look into other software for mesh generation
 * https://www.nektar.info/nekmesh-an-open-source-high-order-mesh-generation-framework/
 * https://cassiopee.onera.fr/
 * TMR
+* https://www.cs.cornell.edu/info/people/vavasis/qmg2.0/meshgen.html
