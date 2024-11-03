@@ -21,3 +21,6 @@ We might want to look into other software for mesh generation
 * TMR
 * https://www.cs.cornell.edu/info/people/vavasis/qmg2.0/meshgen.html
 * https://www.overtureframework.org
+* meshkit
+    * https://sigma.mcs.anl.gov/downloads/
+    * https://bitbucket.org/fathomteam/meshkit
