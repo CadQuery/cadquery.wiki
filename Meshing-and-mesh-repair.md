@@ -32,3 +32,4 @@ Remeshing tools:
 
 Misc:
 * https://gaoxifeng.github.io/
+* https://igl.ethz.ch/code/
