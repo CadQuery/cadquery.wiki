@@ -29,3 +29,6 @@ Remeshing tools:
 * mmg
 * https://github.com/valette/ACVD
 * https://github.com/BrunoLevy/geogram/wiki/Remeshing
+
+Misc:
+* https://gaoxifeng.github.io/
