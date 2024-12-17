@@ -6,9 +6,11 @@ Update the version string: `version="x.y.z".
 
 Change the version number in the `__init__.py` file in the root `cadquery` directory: `__version__ = "x.y-dev"` becomes `__version__ = "x.y.z"`
 
-## doc/conf.py Changes
+## ~~doc/conf.py Changes~~
 
-Update the sphinx doc short and full version strings.  `version="x.y"`  `release="x.y.z"`.
+~~Update the sphinx doc short and full version strings.  `version="x.y"`  `release="x.y.z"`.~~
+
+_doc/conf.py will pick up the version change automatically now(todo: verify this is working as expected in the next release 2.5)._
 
 ## Update changes.md
 
@@ -84,7 +86,7 @@ A Release should be created through the GitHub interface, and that release shoul
 
 Tagging the release will automatically build the conda packages.
 
-## Change __init__.py, setup.py and doc/conf.py version back to dev
+## Change __init__.py, setup.py ~~and doc/conf.py~~ version back to dev
 
 Example: `__version__ = "2.2.0"` would be become `__version__ = "2.3-dev"` to start next release cycle.
 
