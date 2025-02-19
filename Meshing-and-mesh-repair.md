@@ -25,6 +25,7 @@ We might want to look into other software for mesh generation
     * https://sigma.mcs.anl.gov/downloads/
     * https://bitbucket.org/fathomteam/meshkit
 * https://sourceforge.net/projects/ani3d/
+* https://sourceforge.net/projects/hexi/
 
 Remeshing tools:
 * mmg
