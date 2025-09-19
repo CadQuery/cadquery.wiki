@@ -22,6 +22,7 @@
 * https://unlimited3d.wordpress.com/
 * https://github.com/gkv311/occt-examples
 * https://github.com/gkv311/occt-draw
+* https://draw.sview.ru/xde-create-nuts/
 
 ## Related software
 
