@@ -8,6 +8,7 @@
 ## Draw.exe
 
 * https://github.com/Open-Cascade-SAS/OCCT/blob/4c8faa5e2dd0d3e4bd7039c908016d8204889c09/src/Draw/Draw_BasicCommands.cxx
+* https://github.com/Open-Cascade-SAS/OCCT/discussions/352
 
 ## Examples and blogs
 
