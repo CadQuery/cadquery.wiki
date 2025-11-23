@@ -1,0 +1,1 @@
+Some relevant discussion [here](https://github.com/CadQuery/cadquery/issues/1854)
